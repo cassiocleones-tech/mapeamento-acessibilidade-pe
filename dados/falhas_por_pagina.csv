@@ -1,0 +1,13 @@
+﻿id;regra;descricao;exemplo
+transparencia;image-alt;Imagem sem atributo de texto alternativo;Imagem com as classes stk-img e wp-image-7244, sem atributo alt.
+transparencia;link-name;Link sem nome acessível;Links de ícone com classe stk-link e destinos /receitas e /despesas.
+transparencia;aria-hidden-focus;Elemento focalizável oculto da tecnologia assistiva;Link para a Ouvidoria com aria-hidden=true e destino www.ouvidoria.pe.gov.br.
+transparencia;color-contrast;Contraste insuficiente entre texto e fundo;Texto Consultas sobre despesas, em um elemento strong.
+transparencia;tabindex;Ordem de foco definida com tabindex positivo;Link Pular para o conteúdo com tabindex=1 e destino #content.
+transparencia;heading-order;Salto de nível na hierarquia de títulos;Título Despesas detalhadas, marcado como h6.
+detran;target-size;Área de toque ou espaçamento insuficiente;Links Imprensa e Ouvidoria do menu institucional, com classe sb-menuLink.
+detran;heading-order;Salto de nível na hierarquia de títulos;Título Veículos (216), marcado como h4 na área de dúvidas frequentes.
+carta;button-name;Botão sem nome acessível;Botão de classe css-1cqwn1f dentro do grupo accessibility-buttons do cabeçalho.
+carta;meta-viewport;Restrição à ampliação da página;A metatag viewport inclui user-scalable=no.
+carta;color-contrast;Contraste insuficiente entre texto e fundo;Etiqueta Serviço digital, exibida em um elemento span da lista de serviços.
+carta;heading-order;Salto de nível na hierarquia de títulos;Título Filtrar, marcado como h3 no relatório móvel.

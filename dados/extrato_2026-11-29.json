@@ -1,0 +1,57 @@
+{
+  "origem": "Extrato dos relatórios públicos do PageSpeed Insights. Uma sessão móvel de laboratório por página. Os exemplos identificam elementos exibidos na lista de falhas.",
+  "perfil": "mobile",
+  "dispositivo": "Moto G Power emulado",
+  "rede": "4G lenta simulada",
+  "navegador": "HeadlessChromium 157.0.8103.38",
+  "paginas": [
+    {
+      "id": "transparencia",
+      "instante": "2026-11-29T22:35:00-03:00",
+      "versao": "13.6.0",
+      "nota": 81,
+      "aprovadas": 22,
+      "manuais": 10,
+      "nao_aplicaveis": 34,
+      "informativas_exibidas": ["identical-links-same-purpose"],
+      "falhas": [
+        {"regra": "image-alt", "exemplo": "Imagem com as classes stk-img e wp-image-7244, sem atributo alt."},
+        {"regra": "link-name", "exemplo": "Links de ícone com classe stk-link e destinos /receitas e /despesas."},
+        {"regra": "aria-hidden-focus", "exemplo": "Link para a Ouvidoria com aria-hidden=true e destino www.ouvidoria.pe.gov.br."},
+        {"regra": "color-contrast", "exemplo": "Texto Consultas sobre despesas, em um elemento strong."},
+        {"regra": "tabindex", "exemplo": "Link Pular para o conteúdo com tabindex=1 e destino #content."},
+        {"regra": "heading-order", "exemplo": "Título Despesas detalhadas, marcado como h6."}
+      ]
+    },
+    {
+      "id": "detran",
+      "instante": "2026-11-29T22:35:15-03:00",
+      "versao": "13.6.0",
+      "nota": 95,
+      "aprovadas": 26,
+      "manuais": 10,
+      "nao_aplicaveis": 34,
+      "informativas_exibidas": ["identical-links-same-purpose"],
+      "falhas": [
+        {"regra": "target-size", "exemplo": "Links Imprensa e Ouvidoria do menu institucional, com classe sb-menuLink."},
+        {"regra": "heading-order", "exemplo": "Título Veículos (216), marcado como h4 na área de dúvidas frequentes."}
+      ]
+    },
+    {
+      "id": "carta",
+      "instante": "2026-11-29T22:35:21-03:00",
+      "versao": "13.6.0",
+      "nota": 85,
+      "aprovadas": 23,
+      "manuais": 10,
+      "nao_aplicaveis": 35,
+      "informativas_exibidas": ["form-field-multiple-labels"],
+      "falhas": [
+        {"regra": "button-name", "exemplo": "Botão de classe css-1cqwn1f dentro do grupo accessibility-buttons do cabeçalho."},
+        {"regra": "meta-viewport", "exemplo": "A metatag viewport inclui user-scalable=no."},
+        {"regra": "color-contrast", "exemplo": "Etiqueta Serviço digital, exibida em um elemento span da lista de serviços."},
+        {"regra": "heading-order", "exemplo": "Título Filtrar, marcado como h3 no relatório móvel."}
+      ]
+    }
+  ]
+}

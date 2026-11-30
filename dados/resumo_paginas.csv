@@ -1,0 +1,4 @@
+﻿id;pagina;url;instante;perfil;lighthouse;nota;regras_com_falha;aprovadas;manuais;nao_aplicaveis;fonte
+transparencia;Portal da Transparência de Pernambuco;https://transparencia.pe.gov.br/;2026-11-29T22:35:00-03:00;mobile;13.6.0;81;6;22;10;34;https://pagespeed.web.dev/analysis/https-transparencia-pe-gov-br/duy50tf9pwtb0fbgey6ef4?form_factor=mobile
+detran;Fale Conosco do Detran-PE;https://www.detran.pe.gov.br/fale-conosco/;2026-11-29T22:35:15-03:00;mobile;13.6.0;95;2;26;10;34;https://pagespeed.web.dev/analysis/https-www-detran-pe-gov-br-fale-conosco/145yywsc2bltsi9ijikrub?form_factor=mobile
+carta;Carta de Serviços de Pernambuco;https://www.pe.gov.br/app/catalog/carta-de-servicos;2026-11-29T22:35:21-03:00;mobile;13.6.0;85;4;23;10;35;https://pagespeed.web.dev/analysis/https-www-pe-gov-br-app-catalog-carta-de-servicos/cqhb6ice7go9nfebt7xi03?form_factor=mobile

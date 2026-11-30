@@ -1,0 +1,10 @@
+﻿regra;paginas_com_falha;paginas_avaliadas
+heading-order;3;3
+color-contrast;2;3
+aria-hidden-focus;1;3
+button-name;1;3
+image-alt;1;3
+link-name;1;3
+meta-viewport;1;3
+tabindex;1;3
+target-size;1;3
