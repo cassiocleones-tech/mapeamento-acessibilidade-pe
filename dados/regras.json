@@ -1,0 +1,11 @@
+{
+  "aria-hidden-focus": "Elemento focalizável oculto da tecnologia assistiva",
+  "button-name": "Botão sem nome acessível",
+  "color-contrast": "Contraste insuficiente entre texto e fundo",
+  "heading-order": "Salto de nível na hierarquia de títulos",
+  "image-alt": "Imagem sem atributo de texto alternativo",
+  "link-name": "Link sem nome acessível",
+  "meta-viewport": "Restrição à ampliação da página",
+  "tabindex": "Ordem de foco definida com tabindex positivo",
+  "target-size": "Área de toque ou espaçamento insuficiente"
+}
