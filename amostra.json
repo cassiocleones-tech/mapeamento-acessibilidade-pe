@@ -1,0 +1,23 @@
+[
+  {
+    "id": "transparencia",
+    "pagina": "Portal da Transparência de Pernambuco",
+    "url": "https://transparencia.pe.gov.br/",
+    "relatorio": "https://pagespeed.web.dev/analysis/https-transparencia-pe-gov-br/duy50tf9pwtb0fbgey6ef4?form_factor=mobile",
+    "inicio_relatorio": "2026-11-29T22:35:00-03:00"
+  },
+  {
+    "id": "detran",
+    "pagina": "Fale Conosco do Detran-PE",
+    "url": "https://www.detran.pe.gov.br/fale-conosco/",
+    "relatorio": "https://pagespeed.web.dev/analysis/https-www-detran-pe-gov-br-fale-conosco/145yywsc2bltsi9ijikrub?form_factor=mobile",
+    "inicio_relatorio": "2026-11-29T22:35:15-03:00"
+  },
+  {
+    "id": "carta",
+    "pagina": "Carta de Serviços de Pernambuco",
+    "url": "https://www.pe.gov.br/app/catalog/carta-de-servicos",
+    "relatorio": "https://pagespeed.web.dev/analysis/https-www-pe-gov-br-app-catalog-carta-de-servicos/cqhb6ice7go9nfebt7xi03?form_factor=mobile",
+    "inicio_relatorio": "2026-11-29T22:35:21-03:00"
+  }
+]
